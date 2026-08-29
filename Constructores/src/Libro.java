@@ -74,4 +74,22 @@ public class Libro {
             );
         }
     }
+
+    @Override
+    public String toString() {
+
+        String nombreAutor;
+
+        if (autor != null) {
+            nombreAutor = autor.getNombre();
+        } else {
+            nombreAutor = "No registrado";
+        }
+
+        return "Libro{" +
+                "titulo='" + titulo + '\'' +
+                ", autor='" + nombreAutor + '\'' +
+                ", añoPublicacion=" + añoPublicacion +
+                '}';
+    }
 }
