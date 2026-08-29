@@ -10,7 +10,13 @@
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("Sistema de Biblioteca");
-        System.out.println("Proyecto de clases y constructores.");
+
+        Libro libro = new Libro(
+                "Cien años de soledad",
+                "Gabriel García Márquez",
+                1967
+        );
+
+        libro.mostrarInformacion();
     }
 }
