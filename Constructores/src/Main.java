@@ -26,16 +26,12 @@ public class Main {
                 "Biblioteca Central"
         );
 
-        libro.mostrarInformacion();
-
-        System.out.println();
+        biblioteca.agregarLibro(libro);
 
         autor.mostrarInformacion();
 
         System.out.println();
 
-        System.out.println(
-                "Biblioteca: " + biblioteca.getNombre()
-        );
+        biblioteca.mostrarLibros();
     }
 }

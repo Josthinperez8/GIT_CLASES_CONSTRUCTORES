@@ -26,4 +26,18 @@ public class Biblioteca {
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
+
+    public void agregarLibro(Libro libro) {
+        libros.add(libro);
+    }
+
+    public void mostrarLibros() {
+
+        System.out.println("Libros de la biblioteca:");
+
+        for (Libro libro : libros) {
+            libro.mostrarInformacion();
+            System.out.println("----------------------");
+        }
+    }
 }
