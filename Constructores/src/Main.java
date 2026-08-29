@@ -17,6 +17,15 @@ public class Main {
                 1967
         );
 
+        Autor autor = new Autor(
+                "Gabriel García Márquez",
+                "Colombiana"
+        );
+
         libro.mostrarInformacion();
+
+        System.out.println();
+
+        autor.mostrarInformacion();
     }
 }
