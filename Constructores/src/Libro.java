@@ -14,9 +14,20 @@ public class Libro {
     private int añoPublicacion;
 
     public Libro(String titulo, Autor autor, int añoPublicacion) {
+
+        if (titulo == null || titulo.isBlank()) {
+            throw new IllegalArgumentException(
+                    "El título no puede estar vacío."
+            );
+        }
+
         this.titulo = titulo;
         this.autor = autor;
         this.añoPublicacion = añoPublicacion;
+    }
+
+    public Libro(String titulo) {
+        this(titulo, null, 0);
     }
 
     public String getTitulo() {
@@ -44,8 +55,23 @@ public class Libro {
     }
 
     public void mostrarInformacion() {
+
         System.out.println("Título: " + titulo);
-        System.out.println("Autor: " + autor.getNombre());
-        System.out.println("Año de publicación: " + añoPublicacion);
+
+        if (autor != null) {
+            System.out.println("Autor: " + autor.getNombre());
+        } else {
+            System.out.println("Autor: No registrado");
+        }
+
+        if (añoPublicacion > 0) {
+            System.out.println(
+                    "Año de publicación: " + añoPublicacion
+            );
+        } else {
+            System.out.println(
+                    "Año de publicación: No registrado"
+            );
+        }
     }
 }

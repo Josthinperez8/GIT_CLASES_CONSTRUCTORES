@@ -33,12 +33,17 @@ public class Main {
                 1997
         );
 
+        Libro libro3 = new Libro(
+                "Libro pendiente de completar"
+        );
+
         Biblioteca biblioteca = new Biblioteca(
                 "Biblioteca Central"
         );
 
         biblioteca.agregarLibro(libro1);
         biblioteca.agregarLibro(libro2);
+        biblioteca.agregarLibro(libro3);
 
         System.out.println(
                 "Biblioteca: " + biblioteca.getNombre()
