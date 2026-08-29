@@ -11,22 +11,40 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Autor autor = new Autor(
+        Autor autor1 = new Autor(
                 "Gabriel García Márquez",
                 "Colombiana"
         );
 
-        Libro libro = new Libro(
+        Autor autor2 = new Autor(
+                "J. K. Rowling",
+                "Británica"
+        );
+
+        Libro libro1 = new Libro(
                 "Cien años de soledad",
-                autor,
+                autor1,
                 1967
+        );
+
+        Libro libro2 = new Libro(
+                "Harry Potter y la piedra filosofal",
+                autor2,
+                1997
         );
 
         Biblioteca biblioteca = new Biblioteca(
                 "Biblioteca Central"
         );
 
-        biblioteca.agregarLibro(libro);
+        biblioteca.agregarLibro(libro1);
+        biblioteca.agregarLibro(libro2);
+
+        System.out.println(
+                "Biblioteca: " + biblioteca.getNombre()
+        );
+
+        System.out.println();
 
         biblioteca.mostrarLibros();
     }
