@@ -22,10 +22,20 @@ public class Main {
                 "Colombiana"
         );
 
+        Biblioteca biblioteca = new Biblioteca(
+                "Biblioteca Central"
+        );
+
         libro.mostrarInformacion();
 
         System.out.println();
 
         autor.mostrarInformacion();
+
+        System.out.println();
+
+        System.out.println(
+                "Biblioteca: " + biblioteca.getNombre()
+        );
     }
 }
