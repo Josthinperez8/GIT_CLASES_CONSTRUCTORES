@@ -10,10 +10,10 @@
 public class Libro {
 
     private String titulo;
-    private String autor;
+    private Autor autor;
     private int añoPublicacion;
 
-    public Libro(String titulo, String autor, int añoPublicacion) {
+    public Libro(String titulo, Autor autor, int añoPublicacion) {
         this.titulo = titulo;
         this.autor = autor;
         this.añoPublicacion = añoPublicacion;
@@ -27,11 +27,11 @@ public class Libro {
         this.titulo = titulo;
     }
 
-    public String getAutor() {
+    public Autor getAutor() {
         return autor;
     }
 
-    public void setAutor(String autor) {
+    public void setAutor(Autor autor) {
         this.autor = autor;
     }
 
@@ -45,7 +45,7 @@ public class Libro {
 
     public void mostrarInformacion() {
         System.out.println("Título: " + titulo);
-        System.out.println("Autor: " + autor);
+        System.out.println("Autor: " + autor.getNombre());
         System.out.println("Año de publicación: " + añoPublicacion);
     }
 }

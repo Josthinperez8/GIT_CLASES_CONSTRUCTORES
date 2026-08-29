@@ -11,15 +11,15 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Libro libro = new Libro(
-                "Cien años de soledad",
-                "Gabriel García Márquez",
-                1967
-        );
-
         Autor autor = new Autor(
                 "Gabriel García Márquez",
                 "Colombiana"
+        );
+
+        Libro libro = new Libro(
+                "Cien años de soledad",
+                autor,
+                1967
         );
 
         Biblioteca biblioteca = new Biblioteca(
@@ -27,10 +27,6 @@ public class Main {
         );
 
         biblioteca.agregarLibro(libro);
-
-        autor.mostrarInformacion();
-
-        System.out.println();
 
         biblioteca.mostrarLibros();
     }
